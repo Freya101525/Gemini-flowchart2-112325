@@ -1,0 +1,5 @@
+{
+  "name": "Flowchart Agent AI",
+  "description": "An agentic AI system that converts natural language into professional Graphviz flowcharts, styled specifically for medical and regulatory workflows.",
+  "requestFramePermissions": []
+}
